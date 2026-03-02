@@ -1,0 +1,89 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Kalkulator Enkripsi - Kriptografi Klasik</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="leaves-left">
+  <span>🍁</span>
+  <span>🍂</span>
+  <span>🍃</span>
+</div>
+
+<div class="leaves-right">
+  <span>🍂</span>
+  <span>🍁</span>
+  <span>🍃</span>
+</div>
+  <div class="container">
+
+    <h1 class="title">
+      Kalkulator Enkripsi Dekripsi
+      <div class="subtitle">Kriptografi Klasik</div>
+    </h1>
+    <div class="autumn-forest">
+  <div class="ground"></div>
+
+  <div class="autumn-tree">
+    <span class="leaf"></span>
+    <span class="leaf"></span>
+  </div>
+
+  <div class="autumn-tree">
+    <span class="leaf"></span>
+  </div>
+
+  <div class="autumn-tree">
+    <span class="leaf"></span>
+    <span class="leaf"></span>
+  </div>
+
+  <div class="autumn-tree">
+    <span class="leaf"></span>
+  </div>
+
+  <div class="autumn-tree">
+    <span class="leaf"></span>
+    <span class="leaf"></span>
+  </div>
+</div>
+
+    <label for="cipher">Pilih Cipher</label>
+    <select id="cipher">
+      <option value="vigenere">Vigenere Cipher</option>
+      <option value="affine">Affine Cipher</option>
+      <option value="playfair">Playfair Cipher</option>
+      <option value="hill">Hill Cipher (2x2)</option>
+      <option value="enigma">Enigma Cipher</option>
+    </select>
+
+    <div id="key-area"></div>
+
+    <label for="input">Masukkan teks</label>
+    <textarea id="input" rows="6"></textarea>
+
+    <div class="mode-switch">
+      <label class="radio-option">
+        <input type="radio" name="mode" value="encrypt" checked>
+        <span>Enkripsi</span>
+      </label>
+
+      <label class="radio-option">
+        <input type="radio" name="mode" value="decrypt">
+        <span>Dekripsi</span>
+      </label>
+    </div>
+
+    <button id="go">Ubah</button>
+
+    <label for="output">Hasil</label>
+    <textarea id="output" rows="6" readonly></textarea>
+
+  </div>
+
+  <script type="module" src="src/main.js"></script>
+</body>
+</html>
